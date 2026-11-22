@@ -28,7 +28,7 @@ export const avengers = [
     //     name: "Steve Rogers",
     //     backgroundColor: "#ffffffff",
     //     color: "#000000ff"
-    // },
+    // }, can add this character back to add more lives
     {
         name: "Thor",
         backgroundColor: "#404040ff",
