@@ -7,12 +7,6 @@ import Header from "./components/Header";
 import AvengerTile from "./components/AvengerTile";
 import Confetti from "react-confetti";
 
-/**
- * features to add
- * - choose a random word instead of a set word
- * - confetti drop on win
- */
-
 export default function App() {
   // state variables
   const [currentWord, setCurrentWord] = useState(getWord);
