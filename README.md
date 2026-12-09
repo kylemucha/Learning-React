@@ -1,4 +1,4 @@
-# projects i built to learn react
+# projects I built to build my React foundations
 
 - React Facts
 - Travel Journal
